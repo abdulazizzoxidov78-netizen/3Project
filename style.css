@@ -1,0 +1,57 @@
+
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+
+}
+body{
+background-color: #70FF7E;
+
+
+}
+
+.container{
+width: 200px;
+padding: 26px 0;
+background-color: blue;
+text-align: center;
+margin: 31px auto;
+border-radius: 20px;
+}
+.container>h1{
+color: white;
+font-weight: 600;
+
+}
+.red,.yellow ,.green{
+width: 200px;
+height: 200px;
+background-color: black;
+border-radius: 50%;
+border: 2px solid #70FF7E;
+}
+.container-svetafor{
+width: 451px;
+background-color: black;
+margin: 0 auto;
+padding: 69px 0;
+}
+.yellow{
+margin: 20px 0;
+background-color: yellow;
+
+}
+.green{
+
+background-color: green;
+
+}
+.red{
+background-color: red;
+
+
+
+}
